@@ -9,7 +9,7 @@ Structure Analyzer/Featurizer (SAF) is a Python package to generate geometric fe
 Features:
 
 - Generate hundreds of numerical structural features for **binary**, **ternary**, and **quaternary** `.cif` files.
-- No coding required - command-line interactive [app](https://github.com/bobleesj/structure-analyzer-featurizer-app) provided.
+- No coding required - command-line interactive [app](https://github.com/EmilJaffal/structure-analyzer-featurizer-app) provided.
 - Process hundreds to tens of thousands of .cif files.
 
 ## Publications

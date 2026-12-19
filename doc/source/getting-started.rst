@@ -14,11 +14,11 @@ First, download the SAF application from the GitHub repository. You can clone (d
 
 .. code-block:: bash
 
-   git clone https://github.com/bobleesj/structure-analyzer-featurizer-app.git
+   git clone https://github.com/EmilJaffal/structure-analyzer-featurizer-app.git
 
 .. note::
 
-   Alternatively, you can download the ZIP file from the GitHub repository (https://github.com/bobleesj/structure-analyzer-featurizer-app) by clicking the green :guilabel:`Code` button and :guilabel:`Download ZIP`. After downloading, extract the contents of the ZIP file to a directory of your choice.
+   Alternatively, you can download the ZIP file from the GitHub repository (https://github.com/EmilJaffal/structure-analyzer-featurizer-app) by clicking the green :guilabel:`Code` button and :guilabel:`Download ZIP`. After downloading, extract the contents of the ZIP file to a directory of your choice.
 
 Next, navigate to the directory and install the required package using pip:
 
